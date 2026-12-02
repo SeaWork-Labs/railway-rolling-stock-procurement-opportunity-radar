@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "铁路车辆招投标采购机会雷达"
+display_name_en: "Railway Rolling Stock Procurement Opportunity Radar"
+short_description: "发现铁路机车车辆、动车组与客货车采购的招投标机会线索，按公告原文核验。"
+description: "发现铁路车辆领域的招投标采购机会线索：铁路机车车辆、动车组、旅客列车、铁路货车、特种车辆与轨道车、车辆零部件与维修、车辆段设备与检测、车辆租赁与服务采购；按公告原文核验采购主体、车辆类别与型号规格、数量、技术参数、交付期限、金额口径与关键时间；默认全国近30个自然日第1页，分析默认近6个月有限样本，排除铁路工程建设、铁路运输服务、铁路专用线建设、城市轨道交通车辆、港口码头、机场场道及铁路车辆仅作背景的项目。"
+default_prompt: "使用 $railway-rolling-stock-procurement-opportunity-radar 查询铁路机车车辆与动车组采购的招投标机会，默认全国近30个自然日第1页，按公告原文核验采购主体、车辆类别与关键时间。"
+examples_zh:
+  - "查全国近30天铁路机车车辆与动车组采购招投标公告，先看第1页。"
+  - "查铁路客车、货车、特种车辆与车辆段检修设备项目，区分车辆采购、维修服务与工程。"
+  - "分析近6个月铁路车辆公告的地区、车辆类别和采购阶段分布，说明样本范围。"
+examples_en:
+  - "Find nationwide railway locomotive and EMU procurement notices from the past 30 days, starting with page one."
+  - "Find railway passenger coaches, freight wagons, special vehicles and depot maintenance equipment projects, separating vehicle purchases, repair services and works."
+  - "Analyze the regional, vehicle-category and procurement-stage distribution of railway rolling stock notices over six months, stating the sample scope."
+interface:
+  display_name: "铁路车辆招投标采购机会雷达"
+  short_description: "发现铁路机车车辆、动车组与客货车采购的招投标机会线索，按公告原文核验。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $railway-rolling-stock-procurement-opportunity-radar 查找铁路机车车辆与动车组采购的招投标机会。"
